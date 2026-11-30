@@ -14777,5 +14777,24 @@
       "freemium_signals"
     ],
     "site_status": "active"
+  },
+  {
+    "categories": [
+      "AI Tools"
+    ],
+    "description": "Free bilingual (English and Chinese) directory of AI tools, browser-playable AI games, and MCP servers organized by job-to-be-done, with editorial notes and free founder submissions.",
+    "is_active": true,
+    "name": "MeetNewAI",
+    "pricing_type": "free",
+    "slug": "meetnewai",
+    "submission_url": "https://meetnewai.com/submit",
+    "url": "https://meetnewai.com",
+    "auth_type": "none",
+    "captcha_type": "none",
+    "requires_login": false,
+    "pricing_signals": [
+      "free_signals"
+    ],
+    "site_status": "active"
   }
 ]
