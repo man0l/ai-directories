@@ -14777,5 +14777,24 @@
       "freemium_signals"
     ],
     "site_status": "active"
+  },
+  {
+    "categories": [
+      "AI",
+      "MCP",
+      "Developer Tools"
+    ],
+    "description": "Free open directory of 470+ MCP servers, Agent Skills (SKILL.md), plugins, and HTTP x402 APIs with JSON/RSS/llms.txt feeds and a zero-auth MCP server.",
+    "is_active": true,
+    "name": "MCPMails Open Directory",
+    "pricing_type": "free",
+    "slug": "mcpmails-open-directory",
+    "submission_url": "https://mcpmails.com/directory/submit",
+    "url": "https://mcpmails.com/directory",
+    "auth_type": "none",
+    "captcha_type": "none",
+    "requires_login": false,
+    "pricing_signals": [],
+    "site_status": "active"
   }
 ]
