@@ -2883,8 +2883,8 @@
     "name": "Merchant Circle",
     "pricing_type": "free",
     "slug": "merchant-circle",
-    "submission_url": "https://www.merchantcircle.com/signup/#â€¹",
-    "url": "https://www.merchantcircle.com/signup/#â€¹",
+    "submission_url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9",
+    "url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9",
     "auth_type": "facebook",
     "captcha_type": "captcha_unknown",
     "site_status": "active",
@@ -7557,7 +7557,7 @@
     ],
     "description": "",
     "is_active": true,
-    "name": "Ben’s Bites News",
+    "name": "Ben\u2019s Bites News",
     "pricing_type": "free",
     "slug": "bens-bites-news",
     "submission_url": "https://news.bensbites.com/submit",
@@ -11504,7 +11504,7 @@
     "categories": [
       "General"
     ],
-    "description": "AI tools, solutions, best practices, and more — all with multilingual support, aiming to foster AI adoption across the globe.",
+    "description": "AI tools, solutions, best practices, and more \u2014 all with multilingual support, aiming to foster AI adoption across the globe.",
     "is_active": true,
     "name": "Beyond AI Tools",
     "pricing_type": "free",
@@ -11988,7 +11988,7 @@
     "categories": [
       "General"
     ],
-    "description": "The World’s Best & Largest Directory Of AI Tools",
+    "description": "The World\u2019s Best & Largest Directory Of AI Tools",
     "is_active": true,
     "name": "Grabon AI Directory",
     "pricing_type": "free",
@@ -14776,6 +14776,25 @@
       "free_signals",
       "freemium_signals"
     ],
+    "site_status": "active"
+  },
+  {
+    "categories": [
+      "Launch Platforms",
+      "SaaS",
+      "AI"
+    ],
+    "description": "Startup & SaaS launch leaderboard (DR 55) with a zero-auth keyless Agent API (POST https://rankinpublic.xyz/api/agent/submit), Remote MCP server (https://rankinpublic.xyz/api/mcp), and /llms.txt. Instant free listing + free dofollow backlink via homepage badge or social post.",
+    "is_active": true,
+    "name": "RankInPublic",
+    "pricing_type": "free",
+    "slug": "rankinpublic",
+    "submission_url": "https://rankinpublic.xyz/api/agent/submit",
+    "url": "https://rankinpublic.xyz",
+    "auth_type": "none",
+    "captcha_type": "none",
+    "requires_login": false,
+    "pricing_signals": [],
     "site_status": "active"
   }
 ]
